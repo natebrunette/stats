@@ -343,6 +343,7 @@
 "Free" = "Ledigt";
 "Swap" = "Växlingsminne";
 "Split the value (App/Wired/Compressed)" = "Dela upp värdet (App/Resident/Komprimerat)";
+"Widget value" = "Värde för widget";
 "RAM utilization threshold" = "Tröskelvärde för minnesanvändning";
 "RAM utilization is" = "Minnesanvändningen är %0";
 "App color" = "Appfärg";

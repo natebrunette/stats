@@ -343,6 +343,7 @@
 "Free" = "Prost";
 "Swap" = "Izmenjevalni prostor";
 "Split the value (App/Wired/Compressed)" = "Razdelitev vrednosti (Aplikacije/Zaklenjen/Stisnjen)";
+"Widget value" = "Vrednost pripomočka";
 "RAM utilization threshold" = "Prag izkoriščenosti RAM-a";
 "RAM utilization is" = "Izkoriščenost pomnilnika RAM je %0";
 "App color" = "Barva aplikacij";

@@ -343,6 +343,7 @@
 "Free" = "মুক্ত";
 "Swap" = "Swap";
 "Split the value (App/Wired/Compressed)" = "মান বিভক্ত করুন (অ্যাপ/ওয়্যার্ড/সংকুচিত)";
+"Widget value" = "উইজেটের মান";
 "RAM utilization threshold" = "RAM ব্যবহারের সীমা";
 "RAM utilization is" = "RAM ব্যবহার %0";
 "App color" = "অ্যাপের রঙ";

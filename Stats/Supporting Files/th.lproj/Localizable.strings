@@ -343,6 +343,7 @@
 "Free" = "ว่าง";
 "Swap" = "Swap";
 "Split the value (App/Wired/Compressed)" = "แบ่งค่า (แอพ / Wired / บีบอัด)";
+"Widget value" = "ค่าของวิดเจ็ต";
 "RAM utilization threshold" = "ขีดจำกัดการใช้หน่วยความจำ";
 "RAM utilization is" = "การใช้หน่วยความจำคือ %0";
 "App color" = "สีของแอพ";

@@ -343,6 +343,7 @@
 "Free" = "Ledig";
 "Swap" = "Swap";
 "Split the value (App/Wired/Compressed)" = "Opdel værdierne (App/Wired/Komprimeret)";
+"Widget value" = "Værdi for widget";
 "RAM utilization threshold" = "Grænseværdi for RAM udnyttelse";
 "RAM utilization is" = "RAM udnyttelse er %0";
 "App color" = "App farve";

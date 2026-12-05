@@ -343,6 +343,7 @@
 "Free" = "Свободна";
 "Swap" = "Swap";
 "Split the value (App/Wired/Compressed)" = "Разделете стойността (Приложения/Зарезервирана/Компресирана)";
+"Widget value" = "Стойност на виджета";
 "RAM utilization threshold" = "Праг на утилизацията на паметта";
 "RAM utilization is" = "Утилизацията на паметта е %0";
 "App color" = "Цвят на приложението"; // translategemma:4b

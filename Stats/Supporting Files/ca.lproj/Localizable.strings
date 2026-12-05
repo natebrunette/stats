@@ -343,6 +343,7 @@
 "Free" = "Lliure";
 "Swap" = "Swap";
 "Split the value (App/Wired/Compressed)" = "Dividir el valor (Aplicació/Física/Comprimida)";
+"Widget value" = "Valor del widget";
 "RAM utilization threshold" = "Límit d'ús de la RAM";
 "RAM utilization is" = "L'ús de la RAM és %0";
 "App color" = "Color de l'aplicació";

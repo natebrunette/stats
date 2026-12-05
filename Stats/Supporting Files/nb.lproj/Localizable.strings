@@ -343,6 +343,7 @@
 "Free" = "Ledig";
 "Swap" = "Swap";
 "Split the value (App/Wired/Compressed)" = "Del verdien (Programmer/Opptatt/Komprimert)";
+"Widget value" = "Verdi for widget";
 "RAM utilization threshold" = "RAM-bruksgrense";
 "RAM utilization is" = "RAM-bruk er %0";
 "App color" = "App-farge";

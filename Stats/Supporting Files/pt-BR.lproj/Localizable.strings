@@ -343,6 +343,7 @@
 "Free" = "Livre";
 "Swap" = "Troca";
 "Split the value (App/Wired/Compressed)" = "Divida o valor (App/Residente/Comprimido)";
+"Widget value" = "Valor do widget";
 "RAM utilization threshold" = "Limite de utilização de RAM";
 "RAM utilization is" = "Utilização de RAM de %0";
 "App color" = "Cor do app";

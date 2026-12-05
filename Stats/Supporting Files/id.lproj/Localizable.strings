@@ -343,6 +343,7 @@
 "Free" = "Kosong";
 "Swap" = "Swap";
 "Split the value (App/Wired/Compressed)" = "Pisahkan nilai (App/Wired/Compressed)";
+"Widget value" = "Nilai widget";
 "RAM utilization threshold" = "Ambang batas penggunaan RAM"; // gemma4:31b
 "RAM utilization is" = "Penggunaan RAM adalah %0"; // translategemma:4b
 "App color" = "Warna aplikasi"; // translategemma:4b

@@ -343,6 +343,7 @@
 "Free" = "空きメモリ";
 "Swap" = "スワップ使用領域";
 "Split the value (App/Wired/Compressed)" = "値を分割する (アプリメモリ/確保されているメモリ/圧縮メモリ)";
+"Widget value" = "ウィジェットの値";
 "RAM utilization threshold" = "RAM使用率のしきい値"; // gemma4:31b
 "RAM utilization is" = "RAM使用率は%0です"; // gemma4:31b
 "App color" = "アプリメモリの色";

@@ -343,6 +343,7 @@
 "Free" = "Voľná";
 "Swap" = "Swap";
 "Split the value (App/Wired/Compressed)" = "Rozdeliť hodnotu (Aplikačná/Pevná/Komprimovaná)";
+"Widget value" = "Hodnota vidžetu";
 "RAM utilization threshold" = "Prahová hodnota využitia pamäte";
 "RAM utilization is" = "Využitie pamäte je %0";
 "App color" = "Aplikačná farba";

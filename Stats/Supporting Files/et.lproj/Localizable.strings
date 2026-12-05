@@ -343,6 +343,7 @@
 "Free" = "Vaba";
 "Swap" = "Saalemälu";
 "Split the value (App/Wired/Compressed)" = "Jagage väärtus (rakendus/juhtmega/tihendatud)";
+"Widget value" = "Vidina väärtus";
 "RAM utilization threshold" = "Muutmälu kasutuslävi";
 "RAM utilization is" = "Muutmälu kasutus on %0";
 "App color" = "Rakenduse värv";

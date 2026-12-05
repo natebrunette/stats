@@ -343,6 +343,7 @@
 "Free" = "여유";
 "Swap" = "스왑";
 "Split the value (App/Wired/Compressed)" = "값 분할 (앱/와이어드/압축됨)";
+"Widget value" = "위젯 값";
 "RAM utilization threshold" = "RAM 사용률 임계값";
 "RAM utilization is" = "RAM 사용률 %0";
 "App color" = "앱 색상";

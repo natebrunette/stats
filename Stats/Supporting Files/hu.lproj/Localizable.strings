@@ -343,6 +343,7 @@
 "Free" = "Szabad";
 "Swap" = "Csereterület";
 "Split the value (App/Wired/Compressed)" = "Ossza fel az értéket (Alkalmazás/Nem lapozható/Tömörített)";
+"Widget value" = "Widzset értéke";
 "RAM utilization threshold" = "RAM használati küszöb";
 "RAM utilization is" = "%0 a RAM használat";
 "App color" = "Alkalmazás színe";

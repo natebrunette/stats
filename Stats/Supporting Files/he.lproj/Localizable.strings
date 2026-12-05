@@ -343,6 +343,7 @@
 "Free" = "משוחרר";
 "Swap" = "החלפה";
 "Split the value (App/Wired/Compressed)" = "(אפליקציה/חוטי/מכווץ) פצל/י את הערך";
+"Widget value" = "ערך הווידג'ט";
 "RAM utilization threshold" = "סף ניצול RAM"; // gemma4:31b
 "RAM utilization is" = "ניצול RAM הוא %0"; // gemma4:31b
 "App color" = "צבע האפליקציה"; // translategemma:4b

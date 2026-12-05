@@ -343,6 +343,7 @@
 "Free" = "Vapaa";
 "Swap" = "Swap";
 "Split the value (App/Wired/Compressed)" = "Jaa arvo (Sovellus/Sidottu/Pakatut)";
+"Widget value" = "Widgetin arvo";
 "RAM utilization threshold" = "RAMin käytön raja";
 "RAM utilization is" = "RAMin käyttö on %0";
 "App color" = "Sovelluksen väri";

@@ -343,6 +343,7 @@
 "Free" = "Vrij";
 "Swap" = "Swap";
 "Split the value (App/Wired/Compressed)" = "Splits waarden (App/Wired/Gecomprimeerd)";
+"Widget value" = "Waarde van de widget";
 "RAM utilization threshold" = "Drempelwaarde RAM-gebruik"; // gemma4:31b
 "RAM utilization is" = "RAM-gebruik is %0"; // gemma4:31b
 "App color" = "Kleur voor app";

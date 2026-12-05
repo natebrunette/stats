@@ -343,6 +343,7 @@
 "Free" = "可使用";
 "Swap" = "交換";
 "Split the value (App/Wired/Compressed)" = "分割值 (App/連動/壓縮)";
+"Widget value" = "小工具值";
 "RAM utilization threshold" = "記憶體利用率臨界值";
 "RAM utilization is" = "記憶體利用率：%0";
 "App color" = "App色彩";

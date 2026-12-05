@@ -343,6 +343,7 @@
 "Free" = "Trống";
 "Swap" = "Bộ nhớ ảo";
 "Split the value (App/Wired/Compressed)" = "Tách giá trị (Ứng dụng/Có dây/Đã nén)";
+"Widget value" = "Giá trị widget";
 "RAM utilization threshold" = "Ngưỡng sử dụng RAM";
 "RAM utilization is" = "Sử dụng RAM là %0";
 "App color" = "Màu ứng dụng";

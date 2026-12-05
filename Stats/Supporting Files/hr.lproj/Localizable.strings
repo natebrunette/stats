@@ -343,6 +343,7 @@
 "Free" = "Slobodno";
 "Swap" = "Virtualno";
 "Split the value (App/Wired/Compressed)" = "Podijeli vrijednost (Program/Rezidentno/Komprimirano)";
+"Widget value" = "Vrijednost vidžeta";
 "RAM utilization threshold" = "Prag korištenja radne memorije";
 "RAM utilization is" = "Korištenje radne memorije je %0";
 "App color" = "Boja aplikacije"; // translategemma:4b

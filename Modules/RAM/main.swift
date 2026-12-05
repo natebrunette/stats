@@ -69,6 +69,9 @@ public class RAM: Module {
     private var splitValueState: Bool {
         return Store.shared.bool(key: "\(self.config.name)_splitValue", defaultValue: false)
     }
+    private var widgetValueState: RAMWidgetValue {
+        RAMWidgetValue(rawValue: Store.shared.string(key: "\(self.config.name)_widgetValue", defaultValue: RAMWidgetValue.usage.rawValue)) ?? .usage
+    }
     private var appColor: NSColor {
         let color = SColor.secondBlue
         let key = Store.shared.string(key: "\(self.config.name)_appColor", defaultValue: color.key)
@@ -161,13 +164,17 @@ public class RAM: Module {
         self.summaryCallback(value.usage)
         
         let total: Double = value.total == 0 ? 1 : value.total
+        var widgetValue: Double = value.usage
+        if self.widgetValueState == .pressure, let percentage = value.pressure.percentage {
+            widgetValue = Double(percentage) / 100
+        }
         self.menuBar.widgets.filter{ $0.isActive }.forEach { (w: SWidget) in
             switch w.item {
             case let widget as Mini:
-                widget.setValue(value.usage)
+                widget.setValue(widgetValue)
                 widget.setPressure(value.pressure.value)
             case let widget as LineChart:
-                widget.setValue(value.usage)
+                widget.setValue(widgetValue)
                 widget.setPressure(value.pressure.value)
             case let widget as BarChart:
                 if self.splitValueState {
@@ -177,7 +184,7 @@ public class RAM: Module {
                         ColorValue(value.compressed/total, color: self.compressedColor)
                     ]])
                 } else {
-                    widget.setValue([[ColorValue(value.usage)]])
+                    widget.setValue([[ColorValue(widgetValue)]])
                     widget.setColorZones((0.8, 0.95))
                     widget.setPressure(value.pressure.value)
                 }

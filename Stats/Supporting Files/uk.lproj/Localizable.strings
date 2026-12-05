@@ -343,6 +343,7 @@
 "Free" = "Вільна";
 "Swap" = "Swap";
 "Split the value (App/Wired/Compressed)" = "Розділити значення (Програми/Постійна/Стисненна)";
+"Widget value" = "Значення віджета";
 "RAM utilization threshold" = "Поріг використання оперативної пам'яті";
 "RAM utilization is" = "Використання оперативної пам'яті %0";
 "App color" = "Колір програми";

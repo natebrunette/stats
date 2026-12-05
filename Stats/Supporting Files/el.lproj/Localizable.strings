@@ -343,6 +343,7 @@
 "Free" = "Ελεύθερη";
 "Swap" = "Ανταλλαγή";
 "Split the value (App/Wired/Compressed)" = "Χωρισμός της τιμής (Εφαρμογή/Δεσμευμένη/Συμπιεσμένη)";
+"Widget value" = "Τιμή του ουίντζετ";
 "RAM utilization threshold" = "Όριο χρήσης RAM"; // gemma4:31b
 "RAM utilization is" = "Η χρήση της RAM είναι %0"; // gemma4:31b
 "App color" = "Χρώμα Εφαρμογής";

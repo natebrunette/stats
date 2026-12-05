@@ -343,6 +343,7 @@
 "Free" = "可用";
 "Swap" = "交换区";
 "Split the value (App/Wired/Compressed)" = "区分显示（App内存/联动内存/压缩内存）";
+"Widget value" = "小组件值";
 "RAM utilization threshold" = "RAM占用阈值";
 "RAM utilization is" = "RAM利用率是 %0";
 "App color" = "App内存颜色";
